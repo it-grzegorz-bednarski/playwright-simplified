@@ -3192,8 +3192,8 @@ __metadata:
   linkType: hard
 
 "html-validate@npm:^11.18.0":
-  version: 11.18.0
-  resolution: "html-validate@npm:11.18.0"
+  version: 11.25.0
+  resolution: "html-validate@npm:11.25.0"
   dependencies:
     "@html-validate/stylish": "npm:^6.0.0"
     "@sidvind/better-ajv-errors": "npm:7.0.0"
@@ -3220,7 +3220,7 @@ __metadata:
       optional: true
   bin:
     html-validate: bin/html-validate.mjs
-  checksum: 10c0/02486ca3f92798013fbfa2a43c24e18a3d73c7c92f21a83b76ce41f84d1a749c49e945aa1fe63b6ca613772930bad85f3e6f91da1f58bbdf6ccf261a65d1b07d
+  checksum: 10c0/a84131ddd1098d637aff54ce4ba8232d2add23637e83e537c712500efac5a4c30a9ec39ad8e3900fa61b7406be050e79df764e508eb16b63fb0fc1112d8eab22
   languageName: node
   linkType: hard
 
