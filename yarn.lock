@@ -239,10 +239,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@html-validate/stylish@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "@html-validate/stylish@npm:6.0.0"
-  checksum: 10c0/f0bd3b53ead31d7f4e911e399356b6c8760a69e6e54c9f593e8a7acdadbe9427be487ea7be3ab3e0c957a4f910a9a79bc41907772e00ce5199964e9125fd7418
+"@html-validate/stylish@npm:^6.2.0":
+  version: 6.2.0
+  resolution: "@html-validate/stylish@npm:6.2.0"
+  checksum: 10c0/81e3fad7a28c6690c524224168dc11412f92db2d327056e0cf262fcb36dc2c909ee2e49803c21f9446c544cf8f556772531747a7f1b16b15e2e6b94debd053da
   languageName: node
   linkType: hard
 
@@ -3192,13 +3192,12 @@ __metadata:
   linkType: hard
 
 "html-validate@npm:^11.18.0":
-  version: 11.18.0
-  resolution: "html-validate@npm:11.18.0"
+  version: 11.30.0
+  resolution: "html-validate@npm:11.30.0"
   dependencies:
-    "@html-validate/stylish": "npm:^6.0.0"
+    "@html-validate/stylish": "npm:^6.2.0"
     "@sidvind/better-ajv-errors": "npm:7.0.0"
     ajv: "npm:^8.0.0"
-    kleur: "npm:^4.1.0"
     prompts: "npm:^2.0.0"
     semver: "npm:^7.0.0"
   peerDependencies:
@@ -3220,7 +3219,7 @@ __metadata:
       optional: true
   bin:
     html-validate: bin/html-validate.mjs
-  checksum: 10c0/02486ca3f92798013fbfa2a43c24e18a3d73c7c92f21a83b76ce41f84d1a749c49e945aa1fe63b6ca613772930bad85f3e6f91da1f58bbdf6ccf261a65d1b07d
+  checksum: 10c0/951e54f72b506e3e24bd950c708a851b4850c743b599e076ccfe22572e060848ff18ff51cebd077b146a9c28c6816bc1b3f4de5f9231214d0f201de6758999be
   languageName: node
   linkType: hard
 
@@ -3666,13 +3665,6 @@ __metadata:
   version: 3.0.3
   resolution: "kleur@npm:3.0.3"
   checksum: 10c0/cd3a0b8878e7d6d3799e54340efe3591ca787d9f95f109f28129bdd2915e37807bf8918bb295ab86afb8c82196beec5a1adcaf29042ce3f2bd932b038fe3aa4b
-  languageName: node
-  linkType: hard
-
-"kleur@npm:^4.1.0":
-  version: 4.1.5
-  resolution: "kleur@npm:4.1.5"
-  checksum: 10c0/e9de6cb49657b6fa70ba2d1448fd3d691a5c4370d8f7bbf1c2f64c24d461270f2117e1b0afe8cb3114f13bbd8e51de158c2a224953960331904e636a5e4c0f2a
   languageName: node
   linkType: hard
 
